@@ -1,0 +1,6 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "dgroom/clock"
+	"$surfaceprop" "plastic"
+	"$alphatest" "1"
+}

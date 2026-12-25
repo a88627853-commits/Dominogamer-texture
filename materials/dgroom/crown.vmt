@@ -1,0 +1,6 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "dgroom/crown"
+	"$surfaceprop" "dirt"
+	"$alphatest" "1"
+}
